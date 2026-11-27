@@ -48,10 +48,10 @@ function padTwoDigits(value) {
 
 function getNextBirthdayDate(referenceDate = new Date()) {
   const year = referenceDate.getFullYear();
-  let target = new Date(year, 3, 28, 0, 0, 0, 0); // 28/04
+  let target = new Date(year, 1, 4, 0, 0, 0, 0); // 04/02
 
   if (target <= referenceDate) {
-    target = new Date(year + 1, 3, 28, 0, 0, 0, 0);
+    target = new Date(year + 1, 1, 4, 0, 0, 0, 0);
   }
 
   return target;
