@@ -4,9 +4,9 @@ const STORAGE_KEYS = {
   musicEnabled: "birthdayMusicEnabledV1",
 };
 const FALLBACK_KEYS = {
-  wishes: "birthdayWishesV1",
-  hearts: "birthdayHeartCountV1",
-  heartVoters: "birthdayHeartVotersV1",
+  wishes: "birthdayWishesV2",
+  hearts: "birthdayHeartCountV2",
+  heartVoters: "birthdayHeartVotersV2",
 };
 
 const defaultWishes = [];
